@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: generatepdf
+
+server:
+  port: 8080
+
+logging:
+  level:
+    org.springframework.web: INFO
+    io.github.antoniojuniorr.generatepdf: DEBUG
